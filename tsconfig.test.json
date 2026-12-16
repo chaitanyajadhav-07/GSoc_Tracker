@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "./.test-dist",
+    "rootDir": "./src",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "target": "ES2022",
+    "isolatedModules": false
+  },
+  "include": ["src/lib/domain/**/*.ts", "src/lib/types/**/*.ts", "src/tests/**/*.ts"]
+}
